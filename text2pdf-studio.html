@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text2PDF Studio — Smart CSS PDF Converter | GogujjoyDigital</title>
+  <meta name="description" content="Text2PDF Studio by GogujjoyDigital — Convert plain TXT files, notes, tables, and math formulas into styled CSS PDFs offline on Android." />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.65;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 28px 20px 40px; }
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-link {
+      color: #38bdf8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .nav-link:hover { text-decoration: underline; }
+    header {
+      text-align: center;
+      padding: 40px 24px;
+      background: linear-gradient(135deg, #1b365d, #0f172a);
+      border: 1px solid #334155;
+      border-radius: 14px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: #0f766e;
+      color: #ccfbf1;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+    }
+    header h1 { font-size: 2.1rem; color: #f8fafc; margin-bottom: 10px; }
+    header p { color: #cbd5e1; font-size: 1.03rem; max-width: 640px; margin: 0 auto; }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #0d9488;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+    .btn:hover { background-color: #0f766e; }
+    .btn-outline {
+      background-color: #1e293b;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+    .btn-outline:hover { background-color: #0f172a; }
+    .card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      font-size: 1.25rem;
+      color: #38bdf8;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 8px;
+    }
+    .card p { color: #cbd5e1; margin-bottom: 10px; }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .feature-item {
+      background-color: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .feature-item h3 {
+      color: #4ade80;
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+    }
+    .feature-item p {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      margin-bottom: 0;
+    }
+    .specs-list {
+      list-style: none;
+    }
+    .specs-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #334155;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+    .specs-list li:last-child { border-bottom: none; }
+    .specs-list strong { color: #f8fafc; }
+    a { color: #38bdf8; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav">
+      <a class="nav-link" href="index.html">&larr; Back to GogujjoyDigital Home</a>
+      <a class="nav-link" href="text2pdf-privacy.html">Privacy Policy</a>
+    </nav>
+
+    <header>
+      <span class="pill">ANDROID UTILITY &bull; OFFLINE PDF ENGINE</span>
+      <h1>Text2PDF Studio</h1>
+      <p>
+        Transform plain <code>.txt</code> files, study notes, Markdown tables, and mathematical formulas into publication-ready CSS styled PDFs directly on your Android phone.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="text2pdf-privacy.html">Read Privacy Policy</a>
+        <a class="btn btn-outline" href="mailto:ujjalgogoi840@gmail.com?subject=Text2PDF%20Studio%20Support">Contact Support</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Key Features</h2>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <h3>Smart CSS Tables</h3>
+          <p>Automatically detects Pipe (<code>|</code>), Box-drawing, Tab-separated (TSV), and multi-space aligned tables and styles them with repeating headers across pages.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Textbook Math Rendering</h3>
+          <p>Renders stacked fractions, square roots with full overlines, superscripts, subscripts, and LaTeX or plain-text formulas cleanly in vector PDF quality.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Multilingual Unicode Fonts</h3>
+          <p>Bundled offline fonts preserve every character, conjunct, number, and sentence structure accurately across English, Assamese, Bengali, Hindi, and more.</p>
+        </div>
+        <div class="feature-item">
+          <h3>5 Pro PDF Themes</h3>
+          <p>Switch instantly between Math Navy, Royal Blue, Emerald Modern, Classic Official, and Purple Gold with A4, Legal, and Letter page sizes.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Clean Document Structure</h3>
+          <p>Smartly formats section headings, bullet lists, bold text, and note callouts while unwrapping hard-wrapped text lines into smooth paragraphs.</p>
+        </div>
+        <div class="feature-item">
+          <h3>100% On-Device Privacy</h3>
+          <p>No account required and zero file uploads. Your text documents and exported PDFs never leave your phone.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>App Information &amp; Support</h2>
+      <ul class="specs-list">
+        <li><strong>App Name:</strong> Text2PDF Studio</li>
+        <li><strong>Package ID:</strong> <code>com.text2pdfstudio.pro</code></li>
+        <li><strong>Developer / Publisher:</strong> GogujjoyDigital</li>
+        <li><strong>Platform:</strong> Android 7.0 (API 24) and above</li>
+        <li><strong>Privacy Policy:</strong> <a href="text2pdf-privacy.html">https://aut647ugoiudygio.github.io/text2pdf-privacy.html</a></li>
+        <li><strong>Official Email:</strong> <a href="mailto:ujjalgogoi840@gmail.com">ujjalgogoi840@gmail.com</a></li>
+        <li><strong>Phone:</strong> +91 9707811042</li>
+        <li><strong>Address:</strong> Na Ali Dhekiajuli, Uttar Hati Chungi Gaon, Jorhat - 785009, Assam, India</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 GogujjoyDigital. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
